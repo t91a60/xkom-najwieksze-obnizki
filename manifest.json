@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "x-kom: największe obniżki",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Układa produkty na x-kom.pl od największej obniżki. Black Week i inne listingi.",
   "permissions": ["storage", "scripting"],
   "host_permissions": ["*://*.x-kom.pl/*", "*://x-kom.pl/*"],
