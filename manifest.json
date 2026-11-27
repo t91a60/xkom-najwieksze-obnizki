@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "x-kom: największe obniżki",
+  "version": "1.0.0",
+  "description": "Układa produkty na x-kom.pl od największej obniżki. Black Week i inne listingi.",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["*://*.x-kom.pl/*", "*://x-kom.pl/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Największe obniżki x-kom",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.x-kom.pl/*", "*://x-kom.pl/*"],
+      "js": ["filter.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
